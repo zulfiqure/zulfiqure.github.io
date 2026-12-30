@@ -68,9 +68,9 @@ My research asks how policy and technology shape banks and labour markets in eme
 ::: {.pub}
 [The Paradox of Progress: Decomposing the Evolution of the Black–White Wage Gap, 1989–2010]{.ptitle}
 
-[MA capstone, Department of Economics, University of Hawaiʻi at Mānoa, 2026]{.meta}
+[MA research paper, Department of Economics, University of Hawaiʻi at Mānoa, 2026]{.meta}
 
-Using harmonized NLSY79 and NLSY97 data on men aged 26–30 and an Oaxaca–Blinder decomposition, I show that the racial log-wage gap widened from 0.199 to 0.238 between 1989 and 2010. Black men's relative gains in education were more than offset by growth in the unexplained component.
+I ask how the Black–White wage gap among men aged 26–30 changed between 1989 and 2010. Using harmonized NLSY79 and NLSY97 data, an Oaxaca–Blinder decomposition separates the part of the gap explained by education and other worker characteristics from the part that is not.
 :::
 
 ## Experience {#experience}
@@ -118,7 +118,7 @@ Credit analyst, relationship manager and branch operations manager.
 ::: {.what}
 [MA in Economics]{.title} · [University of Hawaiʻi at Mānoa]{.org}
 
-East-West Center Graduate Degree Fellow. Capstone in labor economics.
+East-West Center Graduate Degree Fellow. Research paper in labor economics.
 :::
 :::
 
