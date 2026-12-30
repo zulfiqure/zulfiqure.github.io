@@ -2,7 +2,8 @@
 title: "Zulfiqure Ali"
 pagetitle: "Zulfiqure Ali — Banking, Finance & Economics"
 description: "Joint Director at Bangladesh Bank. MA in Economics, University of Hawaiʻi at Mānoa. Research on monetary transmission, banking and labour markets in emerging economies."
-image: images/profile.jpg
+image: images/social-card.png
+image-alt: "Zulfiqure Ali, Joint Director, Bangladesh Bank"
 ---
 
 ```{=html}
@@ -19,7 +20,7 @@ image: images/profile.jpg
   <div class="who">
     <div class="kicker">Central banking · Economics · Finance</div>
     <h1>Zulfiqure Ali</h1>
-    <p class="tagline" style="font-style:italic;margin:0.2rem 0 0.8rem;">I study how monetary policy and bank regulation transmit through banking systems in emerging economies.</p>
+    <p class="tagline" style="font-style:italic;margin:0.2rem 0 0.8rem;">I study how monetary policy and AI shape banks and labor markets in emerging economies.</p>
     <p class="role"><strong>Joint Director, Bangladesh Bank</strong><br>
     MA in Economics, University of Hawaiʻi at Mānoa · East-West Center Fellow<br>
     Chattogram, Bangladesh</p>

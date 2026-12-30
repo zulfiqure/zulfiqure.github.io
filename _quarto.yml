@@ -26,7 +26,7 @@ website:
       - text: "Contact"
         href: "#contact"
   page-footer:
-    center: "© 2026 Zulfiqure Ali · Built with [Quarto](https://quarto.org)"
+    center: "Views expressed here are my own and do not represent those of Bangladesh Bank.<br>© 2026 Zulfiqure Ali · Built with [Quarto](https://quarto.org)"
 
 format:
   html:
